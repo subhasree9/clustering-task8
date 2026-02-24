@@ -30,10 +30,3 @@ Through this task, I understood:
 * How to determine optimal clusters using Elbow Method
 * How to evaluate clustering using Silhouette Score
 This task helped me gain practical experience in clustering and data visualization.
-
-
-If you want, I can also give:
-
-* 🔥 Slightly more impressive version (for internship reviewers)
-* 📊 Version with screenshot section
-* 🎯 Very short version (if they prefer minimal README)
